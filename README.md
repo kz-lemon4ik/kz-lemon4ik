@@ -8,14 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://lemon4ik.kz/about"><img src="assets/lemon.svg" width="19" height="19" align="absmiddle" alt=""> All links</a>
-  &nbsp;&nbsp;
-  <a href="https://ai.lemon4ik.kz/"><img src="assets/ai-guide.svg" width="19" height="19" align="absmiddle" alt=""> Local AI guide</a>
-  &nbsp;&nbsp;
-  <a href="https://osu.scans.moe/"><img src="assets/osu-scans.svg" width="19" height="19" align="absmiddle" alt=""> osu!Scans</a>
+  <picture><img src="assets/lemon.svg" width="16" height="16" align="absmiddle" alt=""></picture>&nbsp;<a href="https://lemon4ik.kz/about">All&#8239;links</a>&nbsp;
+  <picture><img src="assets/ai-guide.svg" width="16" height="16" align="absmiddle" alt=""></picture>&nbsp;<a href="https://ai.lemon4ik.kz/">Local&#8239;AI&#8239;guide</a>&nbsp;
+  <picture><img src="assets/osu-scans.svg" width="16" height="16" align="absmiddle" alt=""></picture>&nbsp;<a href="https://osu.scans.moe/">osu!Scans</a>
 </p>
-
-### [Latest videos](https://www.youtube.com/@kz_lemon4ik/videos)
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=nHhOeaaKAjo"><img src="https://i.ytimg.com/vi/nHhOeaaKAjo/mqdefault.jpg" width="32%" alt="ЛУЧШАЯ нейросеть НА ТВОЙ КОМПЬЮТЕР"></a>
