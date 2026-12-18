@@ -1,0 +1,46 @@
+name: Update YouTube videos
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-videos
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Read public uploads
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSL --retry 3 --max-time 45 -o yt-dlp https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp
+          echo '64dc23fcd1838b1c085d20b4e60c63add7d8847f93348f58f28dc91ddf9a07cf  yt-dlp' | sha256sum --check
+          python3 yt-dlp --ignore-config --flat-playlist --playlist-items 1:15 --dump-single-json \
+            'https://www.youtube.com/channel/UCzFjKxhvBba8RZOagQiLjIw/videos' > videos.json
+
+      - name: Refresh thumbnails
+        run: python3 .github/scripts/update_videos.py < "$RUNNER_TEMP/videos.json"
+
+      - name: Publish changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- README.md; then
+            echo 'No changes to publish.'
+            exit 0
+          fi
+          git config user.name KZ_Lemon4ik
+          git config user.email 31770414+kz-lemon4ik@users.noreply.github.com
+          git commit -m 'chore(profile): refresh YouTube videos' -- README.md
+          gh auth setup-git --hostname github.com
+          git push origin HEAD:main
