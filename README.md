@@ -15,8 +15,8 @@
 
 <!-- videos:start -->
 <p align="center">
+  <a href="https://www.youtube.com/watch?v=m7C4NT2QLU8"><img src="https://i.ytimg.com/vi/m7C4NT2QLU8/mqdefault.jpg" width="32%" alt="Нейросети ПО ПАСПОРТУ: что задумали в США?"></a>
   <a href="https://www.youtube.com/watch?v=nHhOeaaKAjo"><img src="https://i.ytimg.com/vi/nHhOeaaKAjo/mqdefault.jpg" width="32%" alt="ЛУЧШАЯ нейросеть НА ТВОЙ КОМПЬЮТЕР"></a>
   <a href="https://www.youtube.com/watch?v=vnUcnandWmg"><img src="https://i.ytimg.com/vi/vnUcnandWmg/mqdefault.jpg" width="32%" alt="НЕЙРОСЕТИ: сколько нам осталось?"></a>
-  <a href="https://www.youtube.com/watch?v=U2UT51ueKcU"><img src="https://i.ytimg.com/vi/U2UT51ueKcU/mqdefault.jpg" width="32%" alt="ВАЙБКОДИНГ для БОГАТЫХ и НИЩИХ (я посчитал, сколько это стоит)"></a>
 </p>
 <!-- videos:end -->
